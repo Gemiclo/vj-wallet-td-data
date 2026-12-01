@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-11-28T01:40:22.051Z",
+  "updated_at": "2026-12-01T03:14:47.451Z",
   "titles": [
     {
       "name": "Tesouro Selic 2031",
       "subtype": "tesouro_selic",
       "indexer": "selic",
       "maturity_date": "2031-03-01",
-      "buy_rate": 0.1131,
-      "sell_rate": 0.1231,
-      "buy_pu": 20299.92,
-      "sell_pu": 20291.35
+      "buy_rate": 0.1142,
+      "sell_rate": 0.1242,
+      "buy_pu": 20309.37,
+      "sell_pu": 20300.82
     },
     {
       "name": "Tesouro Prefixado 2029",
       "subtype": "tesouro_prefixado",
       "indexer": "prefixado",
       "maturity_date": "2029-01-01",
-      "buy_rate": 13.8,
-      "sell_rate": 13.92,
-      "buy_pu": 765.07,
-      "sell_pu": 763.4
+      "buy_rate": 13.63,
+      "sell_rate": 13.75,
+      "buy_pu": 767.83,
+      "sell_pu": 766.16
     },
     {
       "name": "Tesouro Prefixado 2032",
       "subtype": "tesouro_prefixado",
       "indexer": "prefixado",
       "maturity_date": "2032-01-01",
-      "buy_rate": 14.17,
-      "sell_rate": 14.29,
-      "buy_pu": 511.46,
-      "sell_pu": 508.75
+      "buy_rate": 14.03,
+      "sell_rate": 14.15,
+      "buy_pu": 514.91,
+      "sell_pu": 512.18
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2037",
       "subtype": "tesouro_prefixado_juros",
       "indexer": "prefixado",
       "maturity_date": "2037-01-01",
-      "buy_rate": 14.28,
-      "sell_rate": 14.4,
-      "buy_pu": 827.26,
-      "sell_pu": 822.21
+      "buy_rate": 14.14,
+      "sell_rate": 14.26,
+      "buy_pu": 833.64,
+      "sell_pu": 828.54
     },
     {
       "name": "Tesouro IPCA+ 2032",
       "subtype": "tesouro_ipca",
       "indexer": "ipca",
       "maturity_date": "2032-08-15",
-      "buy_rate": 7.35,
-      "sell_rate": 7.47,
-      "buy_pu": 3196.07,
-      "sell_pu": 3175.86
+      "buy_rate": 7.47,
+      "sell_rate": 7.59,
+      "buy_pu": 3177.13,
+      "sell_pu": 3157.07
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2037",
       "subtype": "tesouro_ipca_juros",
       "indexer": "ipca",
       "maturity_date": "2037-05-15",
-      "buy_rate": 7.27,
-      "sell_rate": 7.39,
-      "buy_pu": 4380.24,
-      "sell_pu": 4342.53
+      "buy_rate": 7.35,
+      "sell_rate": 7.47,
+      "buy_pu": 4356.77,
+      "sell_pu": 4319.35
     },
     {
       "name": "Tesouro IPCA+ 2040",
       "subtype": "tesouro_ipca",
       "indexer": "ipca",
       "maturity_date": "2040-08-15",
-      "buy_rate": 7.15,
-      "sell_rate": 7.27,
-      "buy_pu": 1864.61,
-      "sell_pu": 1836.36
+      "buy_rate": 7.2,
+      "sell_rate": 7.32,
+      "buy_pu": 1853.5,
+      "sell_pu": 1825.45
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2045",
       "subtype": "tesouro_ipca_juros",
       "indexer": "ipca",
       "maturity_date": "2045-05-15",
-      "buy_rate": 7.19,
-      "sell_rate": 7.31,
-      "buy_pu": 4248.96,
-      "sell_pu": 4197.51
+      "buy_rate": 7.23,
+      "sell_rate": 7.35,
+      "buy_pu": 4233.36,
+      "sell_pu": 4182.22
     },
     {
       "name": "Tesouro IPCA+ 2050",
@@ -88,278 +88,278 @@
       "maturity_date": "2050-08-15",
       "buy_rate": 7.19,
       "sell_rate": 7.31,
-      "buy_pu": 931.08,
-      "sell_pu": 906.85
+      "buy_pu": 931.44,
+      "sell_pu": 907.21
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2060",
       "subtype": "tesouro_ipca_juros",
       "indexer": "ipca",
       "maturity_date": "2060-08-15",
-      "buy_rate": 7.18,
-      "sell_rate": 7.3,
-      "buy_pu": 4185.9,
-      "sell_pu": 4124.21
+      "buy_rate": 7.22,
+      "sell_rate": 7.34,
+      "buy_pu": 4166.79,
+      "sell_pu": 4105.61
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2030",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2049-12-15",
-      "buy_rate": 7.23,
-      "sell_rate": 7.35,
-      "buy_pu": 2087.25,
-      "sell_pu": 2062.28
+      "buy_rate": 7.28,
+      "sell_rate": 7.4,
+      "buy_pu": 2077.61,
+      "sell_pu": 2052.81
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2035",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2054-12-15",
-      "buy_rate": 7.2,
-      "sell_rate": 7.32,
-      "buy_pu": 1481.91,
-      "sell_pu": 1456.04
+      "buy_rate": 7.23,
+      "sell_rate": 7.35,
+      "buy_pu": 1475.97,
+      "sell_pu": 1450.23
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2040",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2059-12-15",
-      "buy_rate": 7.16,
-      "sell_rate": 7.28,
-      "buy_pu": 1057.05,
-      "sell_pu": 1032.82
+      "buy_rate": 7.19,
+      "sell_rate": 7.31,
+      "buy_pu": 1051.34,
+      "sell_pu": 1027.26
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2045",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2064-12-15",
-      "buy_rate": 7.16,
-      "sell_rate": 7.28,
-      "buy_pu": 749.73,
-      "sell_pu": 728.48
+      "buy_rate": 7.18,
+      "sell_rate": 7.3,
+      "buy_pu": 746.43,
+      "sell_pu": 725.29
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2050",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2069-12-15",
-      "buy_rate": 7.15,
-      "sell_rate": 7.27,
-      "buy_pu": 533.2,
-      "sell_pu": 515.22
+      "buy_rate": 7.18,
+      "sell_rate": 7.3,
+      "buy_pu": 528.85,
+      "sell_pu": 511.02
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2055",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2074-12-15",
-      "buy_rate": 7.14,
-      "sell_rate": 7.26,
-      "buy_pu": 379.55,
-      "sell_pu": 364.71
+      "buy_rate": 7.18,
+      "sell_rate": 7.3,
+      "buy_pu": 374.68,
+      "sell_pu": 360.04
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2060",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2079-12-15",
-      "buy_rate": 7.14,
-      "sell_rate": 7.26,
-      "buy_pu": 269.39,
-      "sell_pu": 257.42
+      "buy_rate": 7.18,
+      "sell_rate": 7.3,
+      "buy_pu": 265.44,
+      "sell_pu": 253.65
     },
     {
       "name": "Tesouro Renda+ Aposentadoria Extra 2065",
       "subtype": "tesouro_renda",
       "indexer": "ipca",
       "maturity_date": "2084-12-15",
-      "buy_rate": 7.14,
-      "sell_rate": 7.26,
-      "buy_pu": 191.22,
-      "sell_pu": 181.71
+      "buy_rate": 7.18,
+      "sell_rate": 7.3,
+      "buy_pu": 188.07,
+      "sell_pu": 178.72
     },
     {
       "name": "Tesouro Educa+ 2027",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2031-12-15",
-      "buy_rate": 7.07,
-      "sell_rate": 7.19,
-      "buy_pu": 4031.9,
-      "sell_pu": 4020.97
+      "buy_rate": 7.19,
+      "sell_rate": 7.31,
+      "buy_pu": 4022.53,
+      "sell_pu": 4011.67
     },
     {
       "name": "Tesouro Educa+ 2028",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2032-12-15",
-      "buy_rate": 7.23,
-      "sell_rate": 7.35,
-      "buy_pu": 3747.98,
-      "sell_pu": 3733.69
+      "buy_rate": 7.35,
+      "sell_rate": 7.47,
+      "buy_pu": 3735.16,
+      "sell_pu": 3720.96
     },
     {
       "name": "Tesouro Educa+ 2029",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2033-12-15",
-      "buy_rate": 7.3,
-      "sell_rate": 7.42,
-      "buy_pu": 3486.69,
-      "sell_pu": 3469.55
+      "buy_rate": 7.42,
+      "sell_rate": 7.54,
+      "buy_pu": 3470.93,
+      "sell_pu": 3453.92
     },
     {
       "name": "Tesouro Educa+ 2030",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2034-12-15",
-      "buy_rate": 7.34,
-      "sell_rate": 7.46,
-      "buy_pu": 3243.74,
-      "sell_pu": 3224.21
+      "buy_rate": 7.44,
+      "sell_rate": 7.56,
+      "buy_pu": 3228.74,
+      "sell_pu": 3209.35
     },
     {
       "name": "Tesouro Educa+ 2031",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2035-12-15",
-      "buy_rate": 7.37,
-      "sell_rate": 7.49,
-      "buy_pu": 3017.42,
-      "sell_pu": 2995.94
+      "buy_rate": 7.45,
+      "sell_rate": 7.57,
+      "buy_pu": 3004.27,
+      "sell_pu": 2982.91
     },
     {
       "name": "Tesouro Educa+ 2032",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2036-12-15",
-      "buy_rate": 7.37,
-      "sell_rate": 7.49,
-      "buy_pu": 2811.34,
-      "sell_pu": 2788.22
+      "buy_rate": 7.44,
+      "sell_rate": 7.56,
+      "buy_pu": 2798.94,
+      "sell_pu": 2775.95
     },
     {
       "name": "Tesouro Educa+ 2033",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2037-12-15",
-      "buy_rate": 7.35,
-      "sell_rate": 7.47,
-      "buy_pu": 2623.61,
-      "sell_pu": 2599.14
+      "buy_rate": 7.42,
+      "sell_rate": 7.54,
+      "buy_pu": 2610.34,
+      "sell_pu": 2586.03
     },
     {
       "name": "Tesouro Educa+ 2034",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2038-12-15",
-      "buy_rate": 7.32,
-      "sell_rate": 7.44,
-      "buy_pu": 2451.89,
-      "sell_pu": 2426.32
+      "buy_rate": 7.38,
+      "sell_rate": 7.5,
+      "buy_pu": 2440.03,
+      "sell_pu": 2414.62
     },
     {
       "name": "Tesouro Educa+ 2035",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2039-12-15",
-      "buy_rate": 7.28,
-      "sell_rate": 7.4,
-      "buy_pu": 2294.86,
-      "sell_pu": 2268.4
+      "buy_rate": 7.34,
+      "sell_rate": 7.46,
+      "buy_pu": 2282.49,
+      "sell_pu": 2256.2
     },
     {
       "name": "Tesouro Educa+ 2036",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2040-12-15",
-      "buy_rate": 7.23,
-      "sell_rate": 7.35,
-      "buy_pu": 2151.27,
-      "sell_pu": 2124.09
+      "buy_rate": 7.29,
+      "sell_rate": 7.41,
+      "buy_pu": 2138.47,
+      "sell_pu": 2111.48
     },
     {
       "name": "Tesouro Educa+ 2037",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2041-12-15",
-      "buy_rate": 7.2,
-      "sell_rate": 7.32,
-      "buy_pu": 2013.82,
-      "sell_pu": 1986.16
+      "buy_rate": 7.26,
+      "sell_rate": 7.38,
+      "buy_pu": 2000.72,
+      "sell_pu": 1973.27
     },
     {
       "name": "Tesouro Educa+ 2038",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2042-12-15",
-      "buy_rate": 7.18,
-      "sell_rate": 7.3,
-      "buy_pu": 1883.88,
-      "sell_pu": 1855.93
+      "buy_rate": 7.23,
+      "sell_rate": 7.35,
+      "buy_pu": 1872.91,
+      "sell_pu": 1845.14
     },
     {
       "name": "Tesouro Educa+ 2039",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2043-12-15",
-      "buy_rate": 7.17,
-      "sell_rate": 7.29,
-      "buy_pu": 1760.47,
-      "sell_pu": 1732.41
+      "buy_rate": 7.21,
+      "sell_rate": 7.33,
+      "buy_pu": 1751.74,
+      "sell_pu": 1723.85
     },
     {
       "name": "Tesouro Educa+ 2040",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2044-12-15",
-      "buy_rate": 7.16,
-      "sell_rate": 7.28,
-      "buy_pu": 1645.57,
-      "sell_pu": 1617.54
+      "buy_rate": 7.2,
+      "sell_rate": 7.32,
+      "buy_pu": 1636.8,
+      "sell_pu": 1608.94
     },
     {
       "name": "Tesouro Educa+ 2041",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2045-12-15",
-      "buy_rate": 7.16,
-      "sell_rate": 7.28,
-      "buy_pu": 1536.22,
-      "sell_pu": 1508.37
+      "buy_rate": 7.19,
+      "sell_rate": 7.31,
+      "buy_pu": 1529.8,
+      "sell_pu": 1502.09
     },
     {
       "name": "Tesouro Educa+ 2042",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2046-12-15",
-      "buy_rate": 7.16,
-      "sell_rate": 7.28,
-      "buy_pu": 1434.24,
-      "sell_pu": 1406.67
+      "buy_rate": 7.19,
+      "sell_rate": 7.31,
+      "buy_pu": 1427.85,
+      "sell_pu": 1400.42
     },
     {
       "name": "Tesouro Educa+ 2043",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2047-12-15",
-      "buy_rate": 7.17,
-      "sell_rate": 7.29,
-      "buy_pu": 1336.84,
-      "sell_pu": 1309.7
+      "buy_rate": 7.19,
+      "sell_rate": 7.31,
+      "buy_pu": 1332.79,
+      "sell_pu": 1305.75
     },
     {
       "name": "Tesouro Educa+ 2044",
       "subtype": "tesouro_educa",
       "indexer": "ipca",
       "maturity_date": "2048-12-15",
-      "buy_rate": 7.17,
-      "sell_rate": 7.29,
-      "buy_pu": 1248.09,
-      "sell_pu": 1221.38
+      "buy_rate": 7.19,
+      "sell_rate": 7.31,
+      "buy_pu": 1244.08,
+      "sell_pu": 1217.47
     },
     {
       "name": "Tesouro Reserva 2036",
@@ -368,8 +368,8 @@
       "maturity_date": "2036-01-01",
       "buy_rate": 0,
       "sell_rate": 0,
-      "buy_pu": 11.271696,
-      "sell_pu": 11.271696
+      "buy_pu": 11.283147,
+      "sell_pu": 11.283147
     },
     {
       "name": "Tesouro Selic 2027",
@@ -377,9 +377,9 @@
       "indexer": "selic",
       "maturity_date": "2027-03-01",
       "buy_rate": 0,
-      "sell_rate": 0.04,
+      "sell_rate": 0.0446,
       "buy_pu": 0,
-      "sell_pu": 20394.97
+      "sell_pu": 20405.12
     },
     {
       "name": "Tesouro Selic 2028",
@@ -387,9 +387,9 @@
       "indexer": "selic",
       "maturity_date": "2028-03-01",
       "buy_rate": 0,
-      "sell_rate": 0.0525,
+      "sell_rate": 0.0535,
       "buy_pu": 0,
-      "sell_pu": 20383.6
+      "sell_pu": 20393.73
     },
     {
       "name": "Tesouro Selic 2029",
@@ -397,9 +397,9 @@
       "indexer": "selic",
       "maturity_date": "2029-03-01",
       "buy_rate": 0,
-      "sell_rate": 0.0682,
+      "sell_rate": 0.0691,
       "buy_pu": 0,
-      "sell_pu": 20365.94
+      "sell_pu": 20375.94
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2027",
@@ -407,9 +407,9 @@
       "indexer": "prefixado",
       "maturity_date": "2027-01-01",
       "buy_rate": 0,
-      "sell_rate": 13.68,
+      "sell_rate": 13.69,
       "buy_pu": 0,
-      "sell_pu": 1036.6
+      "sell_pu": 1037.12
     },
     {
       "name": "Tesouro Prefixado 2027",
@@ -417,9 +417,9 @@
       "indexer": "prefixado",
       "maturity_date": "2027-01-01",
       "buy_rate": 0,
-      "sell_rate": 13.65,
+      "sell_rate": 13.66,
       "buy_pu": 0,
-      "sell_pu": 988.38
+      "sell_pu": 988.88
     },
     {
       "name": "Tesouro Prefixado 2028",
@@ -427,9 +427,9 @@
       "indexer": "prefixado",
       "maturity_date": "2028-01-01",
       "buy_rate": 0,
-      "sell_rate": 13.79,
+      "sell_rate": 13.65,
       "buy_pu": 0,
-      "sell_pu": 868.95
+      "sell_pu": 870.56
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2029",
@@ -437,9 +437,9 @@
       "indexer": "prefixado",
       "maturity_date": "2029-01-01",
       "buy_rate": 0,
-      "sell_rate": 13.81,
+      "sell_rate": 13.64,
       "buy_pu": 0,
-      "sell_pu": 977.98
+      "sell_pu": 981.18
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2031",
@@ -447,9 +447,9 @@
       "indexer": "prefixado",
       "maturity_date": "2031-01-01",
       "buy_rate": 0,
-      "sell_rate": 14.14,
+      "sell_rate": 14,
       "buy_pu": 0,
-      "sell_pu": 923.38
+      "sell_pu": 927.56
     },
     {
       "name": "Tesouro Prefixado 2031",
@@ -457,9 +457,9 @@
       "indexer": "prefixado",
       "maturity_date": "2031-01-01",
       "buy_rate": 0,
-      "sell_rate": 14.18,
+      "sell_rate": 14.04,
       "buy_pu": 0,
-      "sell_pu": 583.72
+      "sell_pu": 586.95
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2033",
@@ -467,9 +467,9 @@
       "indexer": "prefixado",
       "maturity_date": "2033-01-01",
       "buy_rate": 0,
-      "sell_rate": 14.37,
+      "sell_rate": 14.23,
       "buy_pu": 0,
-      "sell_pu": 876.88
+      "sell_pu": 882.03
     },
     {
       "name": "Tesouro Prefixado com Juros Semestrais 2035",
@@ -477,9 +477,9 @@
       "indexer": "prefixado",
       "maturity_date": "2035-01-01",
       "buy_rate": 0,
-      "sell_rate": 14.44,
+      "sell_rate": 14.29,
       "buy_pu": 0,
-      "sell_pu": 844.19
+      "sell_pu": 850.4
     },
     {
       "name": "Tesouro IPCA+ 2029",
@@ -487,9 +487,9 @@
       "indexer": "ipca",
       "maturity_date": "2029-05-15",
       "buy_rate": 0,
-      "sell_rate": 7.24,
+      "sell_rate": 7.38,
       "buy_pu": 0,
-      "sell_pu": 4033.52
+      "sell_pu": 4022.33
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2030",
@@ -497,9 +497,9 @@
       "indexer": "ipca",
       "maturity_date": "2030-08-15",
       "buy_rate": 0,
-      "sell_rate": 7.35,
+      "sell_rate": 7.46,
       "buy_pu": 0,
-      "sell_pu": 4671.35
+      "sell_pu": 4657.48
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2032",
@@ -507,9 +507,9 @@
       "indexer": "ipca",
       "maturity_date": "2032-08-15",
       "buy_rate": 0,
-      "sell_rate": 7.43,
+      "sell_rate": 7.55,
       "buy_pu": 0,
-      "sell_pu": 4566.85
+      "sell_pu": 4544.35
     },
     {
       "name": "Tesouro IPCA+ 2035",
@@ -517,9 +517,9 @@
       "indexer": "ipca",
       "maturity_date": "2035-05-15",
       "buy_rate": 0,
-      "sell_rate": 7.54,
+      "sell_rate": 7.58,
       "buy_pu": 0,
-      "sell_pu": 2596.06
+      "sell_pu": 2589
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2035",
@@ -527,9 +527,9 @@
       "indexer": "ipca",
       "maturity_date": "2035-05-15",
       "buy_rate": 0,
-      "sell_rate": 7.5,
+      "sell_rate": 7.55,
       "buy_pu": 0,
-      "sell_pu": 4375.5
+      "sell_pu": 4363.81
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2040",
@@ -537,9 +537,9 @@
       "indexer": "ipca",
       "maturity_date": "2040-08-15",
       "buy_rate": 0,
-      "sell_rate": 7.31,
+      "sell_rate": 7.37,
       "buy_pu": 0,
-      "sell_pu": 4354.82
+      "sell_pu": 4334.49
     },
     {
       "name": "Tesouro IPCA+ 2045",
@@ -547,9 +547,9 @@
       "indexer": "ipca",
       "maturity_date": "2045-05-15",
       "buy_rate": 0,
-      "sell_rate": 7.28,
+      "sell_rate": 7.3,
       "buy_pu": 0,
-      "sell_pu": 1317.2
+      "sell_pu": 1313.22
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2050",
@@ -557,9 +557,9 @@
       "indexer": "ipca",
       "maturity_date": "2050-08-15",
       "buy_rate": 0,
-      "sell_rate": 7.32,
+      "sell_rate": 7.35,
       "buy_pu": 0,
-      "sell_pu": 4193.11
+      "sell_pu": 4180.85
     },
     {
       "name": "Tesouro IPCA+ com Juros Semestrais 2055",
@@ -567,9 +567,9 @@
       "indexer": "ipca",
       "maturity_date": "2055-05-15",
       "buy_rate": 0,
-      "sell_rate": 7.3,
+      "sell_rate": 7.34,
       "buy_pu": 0,
-      "sell_pu": 4089.25
+      "sell_pu": 4071.31
     },
     {
       "name": "Tesouro Educa+ 2026",
@@ -577,9 +577,9 @@
       "indexer": "ipca",
       "maturity_date": "2030-12-15",
       "buy_rate": 0,
-      "sell_rate": 7.08,
+      "sell_rate": 7.19,
       "buy_pu": 0,
-      "sell_pu": 3409.85
+      "sell_pu": 3404.41
     },
     {
       "name": "Tesouro IGPM+ com Juros Semestrais 2031",
@@ -587,9 +587,9 @@
       "indexer": "prefixado",
       "maturity_date": "2031-01-01",
       "buy_rate": 0,
-      "sell_rate": 7.75,
+      "sell_rate": 7.7,
       "buy_pu": 0,
-      "sell_pu": 8153.8
+      "sell_pu": 8172.1
     }
   ]
 }
