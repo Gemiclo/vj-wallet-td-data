@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:48:25.100Z",
+  "updated_at": "2026-12-09T03:55:50.048Z",
   "titles": [
     {
       "name": "Tesouro Selic 2031",
@@ -368,8 +368,8 @@
       "maturity_date": "2036-01-01",
       "buy_rate": 0,
       "sell_rate": 0,
-      "buy_pu": 11.311829,
-      "sell_pu": 11.311829
+      "buy_pu": 11.317574,
+      "sell_pu": 11.317574
     },
     {
       "name": "Tesouro Selic 2027",
